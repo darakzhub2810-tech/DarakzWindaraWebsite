@@ -1,0 +1,11 @@
+<div class="card">
+  <img src="LINK_GAMBAR_PREVIEW" alt="Skin Name">
+  <h3>NAMA SKIN</h3>
+
+  <div class="actions">
+    <a href="LINK_DOWNLOAD" download>Download</a>
+    <button onclick="copyLink(this)" data-link="LINK_COPY">
+      Copy Link
+    </button>
+  </div>
+</div>
